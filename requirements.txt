@@ -1,0 +1,6 @@
+uvicorn
+fastapi
+nltk
+psutil
+sentence-transformers
+pytest
